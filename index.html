@@ -3,17 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Veform — Voice Journal & Guided Daily Check-In App</title>
-  <meta name="description" content="Veform is a guided journal you talk to. Complete your daily check-in with a 2-minute voice conversation, then see your mood, themes, and patterns emerge over time. No typing, no blank page.">
+  <title>Respool — Voice Journal & Guided Daily Check-In App</title>
+  <meta name="description" content="Respool is a guided journal you talk with. Complete your daily check-in with a 2-minute voice conversation, then see your mood, themes, and patterns emerge over time. No typing, no blank page.">
   
-  <link rel="canonical" href="https://app.veform.co/">
-<meta property="og:title" content="Veform — Voice Journal & Guided Daily Check-In App">
-<meta property="og:description" content="A guided journal you talk to. Complete your daily check-in with a 2-minute voice conversation and watch your mood, themes, and patterns emerge over time.">
+  <link rel="canonical" href="https://respool.me/">
+<meta property="og:title" content="Respool — Voice Journal & Guided Daily Check-In App">
+<meta property="og:description" content="A guided journal you talk with. Complete your daily check-in with a 2-minute voice conversation and watch your mood, themes, and patterns emerge over time.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://app.veform.co/">
-<meta property="og:image" content="https://app.veform.co/og_image.png">
+<meta property="og:url" content="https://respool.me/">
+<meta property="og:image" content="https://respool.me/og_image.png">
 <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="logo_space_64.png" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -26,56 +28,38 @@
     </nav>
 
     <div class="logo-container">
-    <img class="logo" src="logo_space.svg" alt="veform logo" width="96" height="96">
-    <p>Veform</p>
+    <img class="logo" src="logo.svg" alt="Respool logo" width="96" height="96">
+    <p>Respool</p>
 </div>
-    <h1>The Guided Journal You Talk To</h1>
+    <h1>The Guided Journal You Talk With</h1>
     <p class="tagline">
         A 2-minute voice conversation, once a day
     </p>
 
-    <section class="pitch" aria-label="Why Veform">
+    <section class="pitch" aria-label="Why Respool">
         <p class="pitch-problem">Most journals hand you a blank page and hope you fill it in.</p>
-        <p class="pitch-solution">Veform talks. You just answer.</p>
+        <p class="pitch-solution">Respool talks to you. You just answer.</p>
       </section>
 
-    <section class="how-it-works" aria-label="How it works">
-      <h2>How it works</h2>
-      <ol class="steps">
-        <li class="step">
-          <span class="step-num" aria-hidden="true">1</span>
-          <span class="step-label">Set your questions</span>
-        </li>
-        <li class="step">
-          <span class="step-num" aria-hidden="true">2</span>
-          <span class="step-label">Daily voice check-in</span>
-        </li>
-        <li class="step">
-          <span class="step-num" aria-hidden="true">3</span>
-          <span class="step-label">Get insights</span>
-        </li>
-      </ol>
-    </section>
 
     <section class="video-section" aria-label="App demos">
-      <h2>See it in action</h2>
       <p>Set your questions, customize assistant conversation style and what insights you want to see.</p>
       <div class="video-grid">
         <div class="video-item">
           <div class="video-frame">
-            <video src="editquestions.webm" autoplay muted playsinline loop aria-label="veform edit questions demo" alt="veform edit check-in questions demo"></video>
+            <video src="editquestions.webm" autoplay muted playsinline loop aria-label="Respool edit questions demo" alt="Respool edit check-in questions demo"></video>
           </div>
           <p class="video-caption">Set questions and customize how your assistant responds to your answers</p>
         </div>
         <div class="video-item">
           <div class="video-frame">
-            <video src="call-video.webm" autoplay muted playsinline loop aria-label="veform voice check-in demo" alt="veform voice journal call demo"></video>
+            <video src="call-video.webm" autoplay muted playsinline loop aria-label="Respool voice check-in demo" alt="Respool voice journal call demo"></video>
           </div>
           <p class="video-caption">Go through your questions with a customizable AI voice assistant</p>
         </div>
         <div class="video-item">
           <div class="video-frame">
-            <video src="insights-video.webm" autoplay muted playsinline loop aria-label="veform insights demo" alt="veform voice journal insights demo"></video>
+            <video src="insights-video.webm" autoplay muted playsinline loop aria-label="Respool insights demo" alt="Respool voice journal insights demo"></video>
           </div>
           <p class="video-caption">Get insights on mood, themes, and patterns over time</p>
         </div>
@@ -107,26 +91,7 @@
 
     <a class="cta" href="download.html">Download the App</a>
 
-    <footer>&copy; veform</footer>
+    <footer>&copy; Respool</footer>
   </main>
-
-  <script src="app.js"></script>
-  <script>
-    honTime('website_event_homepage_visit', uuid);
-
-    document.querySelectorAll('.nav a').forEach(function (link) {
-      link.addEventListener('click', function () {
-        var label = (link.textContent || 'link').trim().toLowerCase();
-        honTime('website_event_homepage_nav_' + label, uuid);
-      });
-    });
-
-    var cta = document.querySelector('.cta');
-    if (cta) {
-      cta.addEventListener('click', function () {
-        honTime('website_event_homepage_download_cta', uuid);
-      });
-    }
-  </script>
 </body>
 </html>

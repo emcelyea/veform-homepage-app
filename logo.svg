@@ -1,0 +1,29 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>Respool logo</title>
+<desc>A spool of thread on a dark starry background. The wound thread forms a voice waveform, with one loose end trailing off.</desc>
+<rect width="400" height="400" rx="92" fill="#0F0818"/>
+<circle cx="48" cy="64" r="2.4" fill="#FFFFFF" opacity="0.9"/>
+<circle cx="90" cy="40" r="1.6" fill="#FFFFFF" opacity="0.5"/>
+<circle cx="34" cy="200" r="2" fill="#FFFFFF" opacity="0.6"/>
+<circle cx="36" cy="320" r="2.2" fill="#FFFFFF" opacity="0.8"/>
+<circle cx="86" cy="350" r="1.4" fill="#FFFFFF" opacity="0.35"/>
+<circle cx="150" cy="52" r="1.4" fill="#FFFFFF" opacity="0.3"/>
+<circle cx="330" cy="50" r="2" fill="#FFFFFF" opacity="0.7"/>
+<circle cx="368" cy="150" r="2.2" fill="#FFFFFF" opacity="0.8"/>
+<circle cx="372" cy="250" r="1.8" fill="#FFFFFF" opacity="0.6"/>
+<circle cx="318" cy="345" r="2" fill="#FFFFFF" opacity="0.7"/>
+<circle cx="366" cy="360" r="1.6" fill="#FFFFFF" opacity="0.5"/>
+<circle cx="200" cy="30" r="1.6" fill="#FFFFFF" opacity="0.5"/>
+<circle cx="230" cy="365" r="1.8" fill="#FFFFFF" opacity="0.55"/>
+<circle cx="170" cy="378" r="1.4" fill="#FFFFFF" opacity="0.4"/>
+<!-- spool ends -->
+<rect x="58" y="67" width="236" height="42" rx="21" fill="#FFFFFF"/>
+<rect x="58" y="291" width="236" height="42" rx="21" fill="#FFFFFF"/>
+<!-- thread, wound as a voice waveform -->
+<rect x="118" y="120.5" width="116" height="23" rx="11.5" fill="#5B6CF9"/>
+<rect x="95" y="154.5" width="162" height="23" rx="11.5" fill="#7468FA"/>
+<rect x="95" y="222.5" width="162" height="23" rx="11.5" fill="#7468FA"/>
+<rect x="118" y="256.5" width="116" height="23" rx="11.5" fill="#5B6CF9"/>
+<!-- widest strand runs off the spool as the loose end -->
+<path d="M85 200H262C312 200 292 268 324 268C342 268 348 254 348 240" fill="none" stroke="#9B5CF6" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
